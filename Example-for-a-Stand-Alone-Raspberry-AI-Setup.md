@@ -5,4 +5,14 @@ Raspberry Pi 4 Modell B 4 GB, ARM-Cortex-A72 4 x, 1,50 GHz, 4 GB RAM, WLAN-ac, B
 
 Intel® Neural Compute Stick 2 Processor: Intel Movidius Myriad X Vision Processing Unit (VPU).
 
-![](images/intel_ncs2.png)
+![ncs2](images/intel_ncs2.png)
+
+![](images/longruner.jpg)
+
+![](images/bruphny_case.jpg)
+
+![](images/periduo_keyboard_mouse.jpg)
+
+![](images/display.jpg)
+
+![](images/.jpg)
