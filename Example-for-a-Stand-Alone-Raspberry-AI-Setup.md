@@ -1,0 +1,32 @@
+# Hardware
+Raspberry Pi 4 Modell B 4 GB, ARM-Cortex-A72 4 x, 1,50 GHz, 4 GB RAM, WLAN-ac, Bluetooth 5, LAN, 4 x USB, 2 x Micro-HDMI.
+
+![raspberry](images/raspberry.jpg)
+
+Intel® Neural Compute Stick 2 Processor: Intel Movidius Myriad X Vision Processing Unit (VPU).
+
+![ncs2](images/intel_ncs2.png)
+
+Longruner for Raspberry Pi 4 Camera Kamera Module Automatic IR-Cut Switching Day/Night Vision Video Module Adjustable Focus 5MP OV5647 Sensor 1080p HD Webcam for Raspberry Pi B/B+/A+/4/3/2/1 LC26.
+
+![](images/longruner.jpg)
+
+Bruphny Case for Raspberry Pi 4 including 5V 3A USB-C power supply, 4 × head sink and cooling fan.
+
+![](images/bruphny_case.jpg)
+
+Perixx PERIDUO-212 DE, Mini keyboard and mouse set, USB-cabel.
+
+![](images/periduo_keyboard_mouse.jpg)
+
+5 Zoll HDMI Touchscreen Monitor - 800 x 480 HD-LCD-screen. 
+
+The assembled Raspberry hardware looks like that:
+
+![](images/alltogether.jpg)
+
+Open issues:
+* The display needs a separate power supply or an usb hup is required as the NCS2 blockes one of the 4 USB ports of the Raspberry.
+* The camera needs a case and a mount
+
+![](images/display.jpg)
