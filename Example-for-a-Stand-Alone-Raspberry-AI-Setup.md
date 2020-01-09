@@ -19,6 +19,4 @@ Perixx PERIDUO-212 DE, Mini keyboard and mouse set, USB-cabel.
 
 ![](images/periduo_keyboard_mouse.jpg)
 
-![](images/display.jpg)
-
-![](images/.jpg)
+5 Zoll HDMI Touchscreen Monitor - 800 x 480 HD-LCD-screen. 
