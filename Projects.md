@@ -9,7 +9,7 @@ In the near future, the "sub-folder-name" will be a folder in the current reposi
 * current results: <any actual feedback and results that you can share>
 * improvements: <let us know where you want to go with your project, futures uses, etc.>
 
-## Trains Watch | Cedric_swiss | Raspberry-Robotics101/trainsWatch
+## Trains Watch | Cedric_swiss | Raspberry-Robotics101/projects/trainsWatch
 (*just an example/project not implemented*) A surveillance camera analyzing the trains passing by.
 * setup: mounted on fixed support using Raspberry Pi 3 Model B+, Intel NCS2, USB Webcam, AC-powered, OpenVINO toolkit, ...
 * current results: it currently outputs the number of trains per day passing by.
