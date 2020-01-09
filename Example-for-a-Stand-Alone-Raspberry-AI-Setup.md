@@ -30,3 +30,6 @@ The assembled Raspberry hardware looks like that:
 Open issues:
 * The display needs a separate power supply or an usb hup is required as the NCS2 blockes one of the 4 USB ports of the Raspberry.
 * The camera needs a case and a mount
+* For the OS a 32GB microSDHC is sufficient
+
+# Software
