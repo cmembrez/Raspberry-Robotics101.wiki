@@ -21,6 +21,8 @@ Perixx PERIDUO-212 DE, Mini keyboard and mouse set, USB-cabel.
 
 5 Zoll HDMI Touchscreen Monitor - 800 x 480 HD-LCD-screen. 
 
+![](images/display.jpg)
+
 The assembled Raspberry hardware looks like that:
 
 ![](images/alltogether.jpg)
@@ -28,5 +30,3 @@ The assembled Raspberry hardware looks like that:
 Open issues:
 * The display needs a separate power supply or an usb hup is required as the NCS2 blockes one of the 4 USB ports of the Raspberry.
 * The camera needs a case and a mount
-
-![](images/display.jpg)
