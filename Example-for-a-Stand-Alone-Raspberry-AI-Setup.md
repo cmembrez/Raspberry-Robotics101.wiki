@@ -7,9 +7,15 @@ Intel® Neural Compute Stick 2 Processor: Intel Movidius Myriad X Vision Process
 
 ![ncs2](images/intel_ncs2.png)
 
+Longruner for Raspberry Pi 4 Camera Kamera Module Automatic IR-Cut Switching Day/Night Vision Video Module Adjustable Focus 5MP OV5647 Sensor 1080p HD Webcam for Raspberry Pi B/B+/A+/4/3/2/1 LC26.
+
 ![](images/longruner.jpg)
 
+Bruphny Case for Raspberry Pi 4 including 5V 3A USB-C power supply, 4 × head sink and cooling fan.
+
 ![](images/bruphny_case.jpg)
+
+Perixx PERIDUO-212 DE, Mini keyboard and mouse set, USB-cabel.
 
 ![](images/periduo_keyboard_mouse.jpg)
 
