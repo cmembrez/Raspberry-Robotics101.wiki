@@ -33,3 +33,10 @@ Open issues:
 * For the OS a 32GB microSDHC is sufficient
 
 # Software
+## Setting up the Raspberry and install the OS
+Follow this tutorial, it works smoothly. [Setting up the Raspberry and install the OS](https://projects.raspberrypi.org/en/projects/raspberry-pi-setting-up)
+
+## Install Openvino Toolkit on the Raspberry
+Follow this tutorial, there are many (outdated) others but you might end up in a messed up opencv environment.
+[Install Openvino Toolkit on the Raspberry](https://docs.openvinotoolkit.org/latest/_docs_install_guides_installing_openvino_raspbian.html)
+
