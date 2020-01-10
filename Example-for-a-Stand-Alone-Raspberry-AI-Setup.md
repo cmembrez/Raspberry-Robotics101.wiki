@@ -35,6 +35,10 @@ Open issues:
 # Software
 ## Setting up the Raspberry and install the OS
 Follow this tutorial, it works smoothly. [Setting up the Raspberry and install the OS](https://projects.raspberrypi.org/en/projects/raspberry-pi-setting-up)
+update and prepare to build
+`sudo apt update && sudo apt upgrade -y`
+`sudo apt install build-essential`
+
 
 ## Install Openvino Toolkit on the Raspberry
 Follow this tutorial, there are many (outdated) others but you might end up in a messed up opencv environment.
