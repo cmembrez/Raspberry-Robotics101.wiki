@@ -34,10 +34,24 @@ Open issues:
 
 # Software
 ## Setting up the Raspberry and install the OS
+### to start
 Follow this tutorial, it works smoothly. [Setting up the Raspberry and install the OS](https://projects.raspberrypi.org/en/projects/raspberry-pi-setting-up)
-update and prepare to build
+
+### Update and prepare to build
+
 `sudo apt update && sudo apt upgrade -y`
 `sudo apt install build-essential`
+
+### Configure python 3 as default
+`sudo update-alternatives --install /usr/bin/python python /usr/bin/python2.7 1`
+`sudo update-alternatives --install /usr/bin/python python /usr/bin/python3.7m 2`
+
+choose the 3.7 version as default
+`sudo update-alternatives --config python`
+
+verify 
+`python --version `
+
 
 
 ## Install Openvino Toolkit on the Raspberry
