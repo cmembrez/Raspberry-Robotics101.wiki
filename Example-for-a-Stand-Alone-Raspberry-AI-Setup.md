@@ -73,12 +73,13 @@ Follow this tutorial, there are many (outdated) others but you might end up in a
 [Install Openvino Toolkit on the Raspberry](https://docs.openvinotoolkit.org/latest/_docs_install_guides_installing_openvino_raspbian.html)
 
 ## Install Openvino Modelzoo Demos
-###build openvino modelzoo
+Download it:
 
 `mkdir ~/openvino_modelzoo && ~/openvino_modelzoo`
 `git clone https://github.com/opencv/open_model_zoo.git`
 `cd open_model_zoo/demos`
 
+### Build openvino modelzoo
 add -DCMAKE_CXX_FLAGS="-march=armv7-a" to the cmake call in build_demos.sh:
 look then like: `cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_CXX_FLAGS="-march=armv7-a" $DEMOS_PATH`
 
