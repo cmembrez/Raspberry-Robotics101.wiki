@@ -49,13 +49,16 @@ Follow this tutorial, it works smoothly. [Setting up the Raspberry and install t
 `sudo update-alternatives --install /usr/bin/python python /usr/bin/python3.7m 2`
 
 choose the 3.7 version as default
+
 `sudo update-alternatives --config python`
 
 verify 
+
 `python --version `
 
 ### Steup SSH to allow excahnge with other Computers (WinScp)
 enable ssh
+
 `sudo apt-get install ssh`
 
 `sudo /etc/init.d/ssh start`
@@ -69,3 +72,19 @@ enable the ssh server in sudo raspi-config->Interfacing options->SSH
 Follow this tutorial, there are many (outdated) others but you might end up in a messed up opencv environment.
 [Install Openvino Toolkit on the Raspberry](https://docs.openvinotoolkit.org/latest/_docs_install_guides_installing_openvino_raspbian.html)
 
+## Install Openvino Modelzoo Demos
+###build openvino modelzoo
+
+`mkdir ~/openvino_modelzoo && ~/openvino_modelzoo`
+`git clone https://github.com/opencv/open_model_zoo.git`
+`cd open_model_zoo/demos`
+
+add -DCMAKE_CXX_FLAGS="-march=armv7-a" to the cmake call in build_demos.sh:
+look then like: `cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_CXX_FLAGS="-march=armv7-a" $DEMOS_PATH`
+
+`./build_demos.sh`
+
+demos are build in the dir ~/omz_demos_build/armv7l/Release
+
+`cd ~/omz_demos_build/armv7l/Release`
+`./interactive_face_detection_demo -d MYRIAD -i cam -m ~/models/face-detection-retail-0004.xm`
