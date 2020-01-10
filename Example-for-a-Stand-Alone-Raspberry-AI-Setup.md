@@ -76,11 +76,13 @@ Follow this tutorial, there are many (outdated) others but you might end up in a
 Download it:
 
 `mkdir ~/openvino_modelzoo && ~/openvino_modelzoo`
+
 `git clone https://github.com/opencv/open_model_zoo.git`
+
 `cd open_model_zoo/demos`
 
 ### Build openvino modelzoo
-add -DCMAKE_CXX_FLAGS="-march=armv7-a" to the cmake call in build_demos.sh:
+add -DCMAKE_CXX_FLAGS="-march=armv7-a" to the cmake call in build_demos.sh.
 look then like: `cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_CXX_FLAGS="-march=armv7-a" $DEMOS_PATH`
 
 `./build_demos.sh`
@@ -88,4 +90,5 @@ look then like: `cmake -DCMAKE_BUILD_TYPE=Release -DCMAKE_CXX_FLAGS="-march=armv
 demos are build in the dir ~/omz_demos_build/armv7l/Release
 
 `cd ~/omz_demos_build/armv7l/Release`
+
 `./interactive_face_detection_demo -d MYRIAD -i cam -m ~/models/face-detection-retail-0004.xm`
