@@ -56,11 +56,11 @@ verify
 
 `python --version `
 
-### install missing python packages
+### Install missing python packages
 
 `pip3 install pyyaml`
 
-### Steup SSH to allow excahnge with other Computers (WinScp)
+### Setup SSH to allow exchange with other Computers (WinScp)
 enable ssh
 
 `sudo apt-get install ssh`
