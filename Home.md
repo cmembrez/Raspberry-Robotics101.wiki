@@ -19,6 +19,9 @@ As the course is using the OpenVINO toolkit from Intel, we will be biased toward
 * Neural Compute Application Zoo (ncappzoo) repository: https://github.com/movidius/ncappzoo/
 * Intel® Neural Compute Stick 2 and Open Source OpenVINO™ Toolkit: https://software.intel.com/en-us/articles/intel-neural-compute-stick-2-and-open-source-openvino-toolkit
 
+## Benchmarks
+* Benchmarking the Intel Neural Compute Stick on the New Raspberry Pi 4, Model B: https://www.hackster.io/news/benchmarking-the-intel-neural-compute-stick-on-the-new-raspberry-pi-4-model-b-e419393f2f97
+
 ## Projects
 We will target projects with AI applications, using the OpenVINO toolkit as a starter.
 
