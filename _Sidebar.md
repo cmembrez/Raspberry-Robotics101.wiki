@@ -4,4 +4,4 @@
 * [Intel OpenVINO toolkit](https://github.com/cmembrez/Raspberry-Robotics101/wiki/Intel-OpenVINO-toolkit)
 * [Projects](https://github.com/cmembrez/Raspberry-Robotics101/wiki/Projects)
   * [Example for a Stand Alone Raspberry AI Setup](https://github.com/cmembrez/Raspberry-Robotics101/wiki/Example-for-a-Stand-Alone-Raspberry-AI-Setup)
-  * [Detection Classification box (DC box)]()
+  * [Detection Classification box (DC box)](https://github.com/cmembrez/Raspberry-Robotics101/wiki/Detection-Classification-box.-(DC-box))
