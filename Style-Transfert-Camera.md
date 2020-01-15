@@ -10,7 +10,7 @@ Install dependencies if needed.
 ### Download Pytorch/examples on Github
 https://github.com/pytorch/examples
 
-Go to examples/fast_neural_style and run "download_saved_models"
+Go to examples/fast_neural_style and run "download_saved_models.py"
 
 `python neural_style.py eval --content-image </path/to/content/image> --model </path/to/saved/model> --output-image </path/to/output/image> --cuda 0`
 
