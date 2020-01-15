@@ -21,3 +21,4 @@ That's all, folks! Enjoy!
 * Get image from Pi camera
 * Modify args (choice image/Pi camera)
 * Test NCS
+* ...
