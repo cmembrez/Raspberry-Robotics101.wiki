@@ -30,7 +30,7 @@ We will target projects with AI applications, using the OpenVINO toolkit as a st
 
 ### Individual or group projects from our Slack channel!
 * robot with chain wheel
-* Style Transfert Camera (Raspberry Pi 4 +2Go)
+* [Style Transfert Camera](https://github.com/cmembrez/Raspberry-Robotics101/wiki/Style-Transfert-Camera)
 
 ### [Example for a Stand Alone Raspberry AI-Setup](Example-for-a-Stand-Alone-Raspberry-AI-Setup)
 
