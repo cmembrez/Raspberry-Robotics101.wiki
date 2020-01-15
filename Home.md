@@ -33,5 +33,5 @@ We will target projects with AI applications, using the OpenVINO toolkit as a st
 
 ### [Example for a Stand Alone Raspberry AI-Setup](Example-for-a-Stand-Alone-Raspberry-AI-Setup)
 
-
+### Style Transfert Camera (Raspberry Pi 4 +2Go)
 
