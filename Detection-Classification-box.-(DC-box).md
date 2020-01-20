@@ -30,7 +30,7 @@ Leaves
 -> Birch
 -> Chestnut
 ```
-**# Dataset**:
+### Dataset:
 1) There are many options on the web with pictures of leaves, fruits ...
 e.g. http://leafsnap.com/dataset/ If you use them be aware of copyright.
 2) If you want to build your own dataset the DC-Box could be a good option.
