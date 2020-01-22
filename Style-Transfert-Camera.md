@@ -9,8 +9,11 @@ And create your own style transfer camera/box.
 
 Usable Raspberry Pi model : Pi 3/4. (Models with 1 GB memory will be limited in image input size. The limitation can be overcome by increasing the swap space, but this will greatly increase the inference time)
 
-The code is based on https://github.com/pytorch/examples/tree/master/fast_neural_style
+Image size limitation :
+* Pi 3/ Pi 4, 1GB : ~200x200px
+* Pi 4, 4GB : ~640 × 480px
 
+The code is based on https://github.com/pytorch/examples/tree/master/fast_neural_style
 
 
 ### Required : Pytorch, Torchvision, and Opencv
