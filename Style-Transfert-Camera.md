@@ -1,4 +1,3 @@
-# Style Transfer Camera
 
 Apply style transfer to picture taken from the Raspberry Pi camera.
 
@@ -26,7 +25,11 @@ Install dependencies if needed.
 
 ![](utils/GUI.png)
 
-For more information on adding a push button (Box), go to the wiki page : 
+* adding a push button (Box) : 
+
+Check the box to add a push button. Use pin 3.3v and n10. See image bellow :
+
+...Image to add...
 
 ### Run it! (command line)
 
