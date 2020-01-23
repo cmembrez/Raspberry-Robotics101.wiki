@@ -32,7 +32,7 @@ Install dependencies if needed.
 
 Check the box to add a push button. Use pin 3.3v and n10. See image bellow :
 
-...Image to add...
+![](https://raspberrypihq.com/wp-content/uploads/2018/02/02_Push-button_bb-min.jpg)
 
 ### Run it! (command line)
 
