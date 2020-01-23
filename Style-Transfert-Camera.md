@@ -1,11 +1,11 @@
 
 Apply style transfer to picture taken from the Raspberry Pi camera.
 
-![](utils/style_transfer.jpg)
+![](images/utils/style_transfer.jpg)
 
 And create your own style transfer camera/box.
 
-![](utils/examples-box.png)
+![](images/utils/examples-box.png)
 
 Usable Raspberry Pi model : Pi 3/4. (Models with 1 GB memory will be limited in image input size. The limitation can be overcome by increasing the swap space, but this will greatly increase the inference time)
 
@@ -26,7 +26,7 @@ Install dependencies if needed.
 
 ### Run it! (Graphical User Interface) -- comming soon!
 
-![](utils/GUI.png)
+![](images/utils/GUI.png)
 
 * adding a push button (Box) : 
 
