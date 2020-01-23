@@ -2,7 +2,7 @@
 Apply style transfer to picture taken from the Raspberry Pi camera.
 
 ![](images/utils/style_transfer.jpg)
-
+![](https://github.com/cmembrez/Raspberry-Robotics101/blob/master/images/utils/GUI.png)
 And create your own style transfer camera/box.
 
 ![](images/utils/examples-box.png)
