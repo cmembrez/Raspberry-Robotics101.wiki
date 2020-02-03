@@ -9,8 +9,23 @@ The Detection Classification Box should take a picture of an object, e.g. Leaf, 
 **Discussion**: on Slack!
 
 ***
+_Instructables - Contest_: https://www.instructables.com/contest/raspi2020/
 
+_Deadline: received by Sponsor by no later than 11:59 p.m. PT on March 2 2020/ 7:59am GMT on March 3 2020_
 
+_Overview; Object of the Contest. The object of the Contest is to create an Instructables project that includes the use of a Raspberry Pi [...].
+
+_Judging. All entries that are in compliance with all terms and conditions of these Rules will be judged on the basis of the following criteria (the "Criteria"):_
+* _clarity_
+* _ingenuity_
+* _creativity_
+* _quality of presentation_
+* _execution of the Instructable_
+
+[How it works](https://www.instructables.com/create/), 
+[How to Write an Instructable Class](https://www.instructables.com/class/How-to-Write-an-Instructable-Class/)
+
+***
 ### Dataset:
 1) There are many options on the web with pictures of leaves, fruits ...
 e.g. http://leafsnap.com/dataset/ If you use them be aware of copyright.
