@@ -1,4 +1,4 @@
-The Detection Classification Box should take a picture of an object, e.g. Leaf, herbs, with a Raspberry Picamera, and the model should recognize the correct name, e.g. Basil, birch,chives ...
+The Detection Classification Box should take a picture of an object, e.g. Leaf, herbs, with a Raspberry Picamera, and the model should recognize the correct name, e.g. Basil, birch, chives ...
 
 **Initiator**: @Thomas
 
@@ -10,39 +10,14 @@ The Detection Classification Box should take a picture of an object, e.g. Leaf, 
 
 ***
 
-### Setup
-We are currently working on creating our own images dataset. Open questions remain:
 
-* Do we create our dataset with our own pictures? or with 'google-image-downloader' (copyright?) ?
-* Where to store it? Github? Google Drive? Google Cloud Platform and buckets?
-
-A suggested structure to store images on the Github itself:
-```
-Folder
--> sub-folder1
--> sub-folder2
--> sub-folder3
-```
-
-```
-Leaves
--> Basil
--> Birch
--> Chestnut
-```
 ### Dataset:
 1) There are many options on the web with pictures of leaves, fruits ...
 e.g. http://leafsnap.com/dataset/ If you use them be aware of copyright.
 2) If you want to build your own dataset the DC-Box could be a good option.
 Creating a dataset might be good practice, but is not required to implement the model on the edge.
 
-### Pre-trained model
-
-### Optimized model
-
-### Implementation with the NC2 on the Raspberry
-
-### Results
-
-* Improvements: the leaf/herbs dataset is only an example and the project can be done on other datasets.
-
+### Pytorch Classifier
+from Anna: https://drive.google.com/open?id=1r8O4KcaGjfv769JONBu5Afkl4zIUjIK_
+* The last accuracy was 94% after 10 epochs and the loss is still decreasing, so we definitely can get a better result. 
+* Next step: convert it to ONNX (<- need volunteer?)
