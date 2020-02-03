@@ -18,6 +18,6 @@ e.g. http://leafsnap.com/dataset/ If you use them be aware of copyright.
 Creating a dataset might be good practice, but is not required to implement the model on the edge.
 
 ### Pytorch Classifier
-from Anna: https://drive.google.com/open?id=1r8O4KcaGjfv769JONBu5Afkl4zIUjIK_
+from Anna: https://colab.research.google.com/drive/1r8O4KcaGjfv769JONBu5Afkl4zIUjIK_?usp=drive_open
 * The last accuracy was 94% after 10 epochs and the loss is still decreasing, so we definitely can get a better result. 
 * Next step: convert it to ONNX (<- need volunteer?)
