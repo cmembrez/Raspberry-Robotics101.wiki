@@ -26,7 +26,8 @@ As the course is using the OpenVINO toolkit from Intel, we will be biased toward
 We will target projects with AI applications, using the OpenVINO toolkit as a starter.
 
 ### Students Projects (Udacity-Intel Edge AI challenge)
-* [Style Transfert Camera](https://github.com/cmembrez/Raspberry-Robotics101/wiki/Style-Transfert-Camera)
+* [Style Transfert Camera](Style-Transfert-Camera)
+* [Detection-Classification box](Detection-Classification-box.-(DC-box))
 * [Example for a Stand Alone Raspberry AI-Setup](Example-for-a-Stand-Alone-Raspberry-AI-Setup)
 
 ### References to tutorials from the web
