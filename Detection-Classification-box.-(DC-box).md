@@ -8,6 +8,8 @@ The Detection Classification Box should take a picture of an object, e.g. Leaf, 
 
 **Discussion**: on Slack!
 
+**Google Drive**: [Shared Folder](https://drive.google.com/open?id=1wUgWwVYkGkXe6_noGpI24l3Pv4C3Z5RM)
+
 ***
 _Instructables - Contest_: https://www.instructables.com/contest/raspi2020/
 
