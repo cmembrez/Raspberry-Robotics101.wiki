@@ -101,14 +101,14 @@ demos are build in the dir ~/omz_demos_build/armv7l/Release
 ### Prepare darknet conform train / test ground truth files
 create a names.txt containing yourClassesCount class names.
 create a ground truth text file each per image and train.txt containing the list of images for the training, test.txt for the list of test images.
-for german traffic sign benchmark dataset this 
+For the german traffic sign benchmark dataset this 
 can be done using code https://github.com/angeligareta/Datasets2Darknet 
 but modify the code to support the classes in your model.
 
 ### Prepare darknet conform config files
 copy cfg/coco.data to cfg/yourdataset.data and change pathes and classes
 copy cfg/yolov3-tiny.cfg to cfg/yolov3-tiny-yourdataset-train.cfg and cfg/yolov3-tiny-yourdataset-test.cfg
-change batch sizes for train f.ex.64 ans subsections to 16, classes to yourClassesCount, for test batchsize 1 and subsections 1.
+change batch sizes for train f.ex.64 and subsections to 16, classes to yourClassesCount, for test batchsize 1 and subsections 1.
 
 in the cfg files change filters before the yolo layer to adapt to yourClassesCount classes
 change [filters=255] to filters=(yourClassesCount + 5)x3 in the 3 [convolutional] before each [yolo] layer 
