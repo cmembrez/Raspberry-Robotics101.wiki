@@ -133,15 +133,18 @@ works with tensorflow version 1.14 but not with tensorflow 2.0 if I remember cor
 
 `cd ~;git clone https://github.com/mystic123/tensorflow-yolo-v3;cd tensorflow-yolo-v3`
 
-`python ./convert_weights_pb.py --class_names yourdataset/names.txt --weights_file yolov3-tiny-yourdataset-train_best.weights --tiny --output_graph yolov3-tiny-yourdataset-train_best.graph --data_format NHWC
+`python ./convert_weights_pb.py --class_names yourdataset/names.txt --weights_file yolov3-tiny-yourdataset-train_best.weights --tiny --output_graph yolov3-tiny-yourdataset-train_best.graph --data_format NHWC`
 
-### Use openvion model optimizer to create the IR model
+### Use openvino model optimizer to create the IR model
+
+create your own extension file 
 
 `cp /opt/intel/openvino/deployment_tools/model_optimizer/extensions/front/tf/yolo_v3_tiny.json yolo_v3_tiny-yourdataset.json`
 
-#### change in yolo_v3_tiny-yourdataset.json classes to yourClassesCount.
+change in yolo_v3_tiny-yourdataset.json classes to yourClassesCount.
 
 `python /opt/intel/openvino/deployment_tools/model_optimizer/mo.py --input_model yolov3-tiny-yourdataset-train_best.graph --log_level=ERROR --reverse_input_channels --tensorflow_use_custom_operations_config yolo_v3_tiny-yourdataset.json --framework tf -b 1`
 
-#### to test the model you can use the demo object_detection_demo_yolov3_async
+to test the model you can use the demo object_detection_demo_yolov3_async
+
 `./object_detection_demo_yolov3_async -i testvideo -m yolov3-tiny-trafficsign-yourdataset_best.xml`
