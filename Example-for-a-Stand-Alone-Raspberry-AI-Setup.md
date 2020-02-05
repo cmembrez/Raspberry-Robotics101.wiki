@@ -98,7 +98,7 @@ demos are build in the dir ~/omz_demos_build/armv7l/Release
 `./interactive_face_detection_demo -d MYRIAD -i cam -m ~/models/face-detection-retail-0004.xm`
 
 # Short summary to train, convert, deploy and test a yolov3 tiny model on a RASPBERRY
-## Prepare darknet conform train / test ground truth files
+### Prepare darknet conform train / test ground truth files
 create a names.txt containing yourClassesCount class names.
 create a ground truth text file each per image and train.txt containing the list of images for the training, test.txt for the list of test images.
 for german traffic sign benchmark dataset this 
@@ -110,31 +110,36 @@ copy cfg/coco.data to cfg/yourdataset.data and change pathes and classes
 copy cfg/yolov3-tiny.cfg to cfg/yolov3-tiny-yourdataset-train.cfg and cfg/yolov3-tiny-yourdataset-test.cfg
 change batch sizes for train f.ex.64 ans subsections to 16, classes to yourClassesCount, for test batchsize 1 and subsections 1.
 
-#### change filters before the yolo layer to adapt to yourClassesCount classes
+in the cfg files change filters before the yolo layer to adapt to yourClassesCount classes
 change [filters=255] to filters=(yourClassesCount + 5)x3 in the 3 [convolutional] before each [yolo] layer 
-filters=XXX 
+`filters=XXX`
 
 ### Use darknet to train and test the model
-https://github.com/AlexeyAB/darknet#how-to-train-to-detect-your-custom-objects
+great descrobtion at https://github.com/AlexeyAB/darknet#how-to-train-to-detect-your-custom-objects.
+Before the build set the GPU flag and the CUDNN flag in the Makefile if you have one.
+`cd ~;git clone https://github.com/AlexeyAB/darknet;cd darknet;make`
 
-./darknet detector train cfg/yourdataset.data cfg/yolov3-tiny-yourdataset-train.cfg -map
-./darknet detector valid cfg/yourdataset.data cfg/yolov3-tiny-yourdataset-test.cfg yolov3-tiny-yourdataset-train_best.weights
+`./darknet detector train cfg/yourdataset.data cfg/yolov3-tiny-yourdataset-train.cfg -map`
+`./darknet detector valid cfg/yourdataset.data cfg/yolov3-tiny-yourdataset-test.cfg yolov3-tiny-yourdataset-train_best.weights`
 
 #### Change darknet.c to not use the hard coded cfg/coco.data but an additional parameter and compile the app
-./darknet detect cfg/yourdataset.data valid cfg/yolov3-tiny-yourdataset-test.cfg yolov3-tiny-yourdataset-train_best.weights image.jpg
+
+`./darknet detect cfg/yourdataset.data valid cfg/yolov3-tiny-yourdataset-test.cfg yolov3-tiny-yourdataset-train_best.weights image.jpg`
 
 ### tensorflow-yolo-v3 to convert a pretrained model to tensorflow graph
 #### dont forget NHWC, othervise you get an error when using the openvino model optimizer
-cd ~;git clone https://github.com/mystic123/tensorflow-yolo-v3;cd tensorflow-yolo-v3
+works with tensorflow version 1.14 but not with tensorflow 2.0 if I remember correctly
+`cd ~;git clone https://github.com/mystic123/tensorflow-yolo-v3;cd tensorflow-yolo-v3`
 
-python ./convert_weights_pb.py --class_names yourdataset/names.txt --weights_file yolov3-tiny-yourdataset-train_best.weights --tiny --output_graph yolov3-tiny-yourdataset-train_best.graph --data_format NHWC
+`python ./convert_weights_pb.py --class_names yourdataset/names.txt --weights_file yolov3-tiny-yourdataset-train_best.weights --tiny --output_graph yolov3-tiny-yourdataset-train_best.graph --data_format NHWC
 
 ### Use openvion model optimizer to create the IR model
-cp /opt/intel/openvino/deployment_tools/model_optimizer/extensions/front/tf/yolo_v3_tiny.json yolo_v3_tiny-yourdataset.json
+
+`cp /opt/intel/openvino/deployment_tools/model_optimizer/extensions/front/tf/yolo_v3_tiny.json yolo_v3_tiny-yourdataset.json`
 
 #### change in yolo_v3_tiny-yourdataset.json classes to yourClassesCount.
 
-python /opt/intel/openvino/deployment_tools/model_optimizer/mo.py --input_model yolov3-tiny-yourdataset-train_best.graph --log_level=ERROR --reverse_input_channels --tensorflow_use_custom_operations_config yolo_v3_tiny-yourdataset.json --framework tf -b 1
+`python /opt/intel/openvino/deployment_tools/model_optimizer/mo.py --input_model yolov3-tiny-yourdataset-train_best.graph --log_level=ERROR --reverse_input_channels --tensorflow_use_custom_operations_config yolo_v3_tiny-yourdataset.json --framework tf -b 1`
 
 #### to test the model you can use the demo object_detection_demo_yolov3_async
-./object_detection_demo_yolov3_async -i testvideo -m yolov3-tiny-trafficsign-yourdataset_best.xml
+`./object_detection_demo_yolov3_async -i testvideo -m yolov3-tiny-trafficsign-yourdataset_best.xml`
