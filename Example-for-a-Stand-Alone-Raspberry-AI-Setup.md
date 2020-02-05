@@ -115,8 +115,9 @@ change [filters=255] to filters=(yourClassesCount + 5)x3 in the 3 [convolutional
 `filters=XXX`
 
 ### Use darknet to train and test the model
-great descrobtion at https://github.com/AlexeyAB/darknet#how-to-train-to-detect-your-custom-objects.
+Great source of information at https://github.com/AlexeyAB/darknet#how-to-train-to-detect-your-custom-objects.
 Before the build set the GPU flag and the CUDNN flag in the Makefile if you have one.
+
 `cd ~;git clone https://github.com/AlexeyAB/darknet;cd darknet;make`
 
 `./darknet detector train cfg/yourdataset.data cfg/yolov3-tiny-yourdataset-train.cfg -map`
@@ -128,7 +129,8 @@ Before the build set the GPU flag and the CUDNN flag in the Makefile if you have
 
 ### tensorflow-yolo-v3 to convert a pretrained model to tensorflow graph
 #### dont forget NHWC, othervise you get an error when using the openvino model optimizer
-works with tensorflow version 1.14 but not with tensorflow 2.0 if I remember correctly
+works with tensorflow version 1.14 but not with tensorflow 2.0 if I remember correctly.
+
 `cd ~;git clone https://github.com/mystic123/tensorflow-yolo-v3;cd tensorflow-yolo-v3`
 
 `python ./convert_weights_pb.py --class_names yourdataset/names.txt --weights_file yolov3-tiny-yourdataset-train_best.weights --tiny --output_graph yolov3-tiny-yourdataset-train_best.graph --data_format NHWC
