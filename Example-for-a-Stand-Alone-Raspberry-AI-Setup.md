@@ -127,7 +127,7 @@ Before the build set the GPU flag and the CUDNN flag in the Makefile if you have
 
 `./darknet detect cfg/yourdataset.data valid cfg/yolov3-tiny-yourdataset-test.cfg yolov3-tiny-yourdataset-train_best.weights image.jpg`
 
-### tensorflow-yolo-v3 to convert a pretrained model to tensorflow graph
+### Use tensorflow-yolo-v3 to convert a pretrained model to tensorflow graph
 #### dont forget NHWC, othervise you get an error when using the openvino model optimizer
 works with tensorflow version 1.14 but not with tensorflow 2.0 if I remember correctly.
 
