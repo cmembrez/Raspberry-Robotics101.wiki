@@ -13,4 +13,8 @@ This is part of the OpenVINO toolkit.
 [[https://docs.openvinotoolkit.org/latest/workflow_steps.png|alt=workflowSteps]]
 
 # Main Tips&Tricks
-<please edit/contribute for any noteworthy Tip&Tricks>
+_CMake Error: The source directory "/opt/intel/openvino/deployment_tools/inference_engine/samples" does not appear to contain CMakeLists.txt._
+
+This error may occur during the install of OpenVINO, following official steps (Build and Run Object Detection Sample
+, point 2.Build the Object Detection Sample") if the folder provided to the "cmake" command does not contain the CMakeLists.txt. 
+With the version l_openvino_toolkit_runtime_raspbian_p_2020.1.023.tgz, the CMakeLists.txt was in a sub-folder: e.g. "/...inference_engine/samples/cpp".
