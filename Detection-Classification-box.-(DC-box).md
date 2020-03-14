@@ -2,7 +2,7 @@ The Detection Classification Box should take a picture of an object, e.g. Leaf, 
 
 **Initiator**: @Thomas
 
-**Participants** (_please update!_): @Anna, @Sarah Majors, @Boris, @S.Bockmann, @Cedric_swiss
+**Participants** (_please update!_): @Anna, @Sarah Majors, @Boris, @S.Bockmann
 
 **List of tasks**: from the Github's menu [Projects](https://github.com/cmembrez/Raspberry-Robotics101/projects/2)
 
